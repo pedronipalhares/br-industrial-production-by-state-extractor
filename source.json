@@ -1,0 +1,22 @@
+{
+  "name": "Brazil · Industrial production by state",
+  "hosts": [
+    "apisidra.ibge.gov.br"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "br_industrial_production_by_state",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "BR_INDUSTRIAL_PRODUCTION_BY_STATE_BEVERAGES.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
